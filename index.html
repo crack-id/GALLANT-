@@ -1,0 +1,689 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GALLANT STORE</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="lutpi.css">
+</head>
+
+<body class="bg-[#A8BE9D] font-['Poppins']">
+
+<!-- NAVBAR -->
+<nav class="bg-[#1B4332] fixed w-full z-20 top-0 left-0 shadow-md">
+
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+
+        <a href="#home" class="flex items-center space-x-3">
+
+            <img src="https://img.pikbest.com/png-images/20241110/-22earth-friendly-logo-design-22_11076999.png!sw800"
+                class="h-8" alt="Logo">
+
+            <span class="text-xl text-white font-semibold">
+                GALLANT HERITAGE
+            </span>
+
+        </a>
+
+        <button id="menu-toggle"
+            class="text-white text-2xl md:hidden">
+            ☰
+        </button>
+
+        <div id="navbar-menu" class="hidden w-full md:block md:w-auto">
+
+            <ul class="flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0">
+
+                <li><a href="#home" class="block py-2 text-white text-lg">Home</a></li>
+
+                <li><a href="#about" class="block py-2 text-white text-lg">About</a></li>
+
+                <li><a href="#products" class="block py-2 text-white text-lg">Products</a></li>
+
+                <li><a href="#cart" class="block py-2 text-white text-lg">
+                    Cart (<span id="cart-count">0</span>)
+                </a></li>
+
+                <li><a href="#contact" class="block py-2 text-white text-lg">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- HERO / HOME -->
+<section id="home" class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center px-8 md:px-20 pt-40 pb-20">
+
+    <div class="space-y-7">
+
+        <div class="min-h-[50vh] flex flex-col justify-center text-left px-2">
+
+            <h1 class="font-['Playfair_Display'] text-4xl md:text-6xl font-bold text-[#1B4332] mb-8">
+                Welcome to GALLANT
+            </h1>
+
+            <p class="text-lg md:text-xl leading-relaxed text-[#26352B]">
+                GALLANT adalah toko perlengkapan outdoor yang menyediakan
+                berbagai kebutuhan untuk menemani setiap petualangan Anda.
+                Mulai dari sepatu gunung, tenda, carrier, hingga berbagai
+                perlengkapan alam bebas lainnya. Kami menghadirkan produk
+                berkualitas yang mengutamakan kenyamanan, ketahanan, dan
+                fungsionalitas untuk mendukung setiap perjalanan Anda.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div>
+
+        <img
+            src="https://kab-nduga.kpu.go.id/public/kab-nduga/images/1763946498_09e7595e4da22553ef10.jpg"
+            alt="Outdoor Adventure"
+            class="w-full h-[450px] object-cover rounded-2xl shadow-xl">
+
+    </div>
+
+</section>
+
+
+
+<!-- ABOUT US -->
+<section id="about" class="px-6 md:px-20 py-20 bg-[#F1F0E6]">
+
+    <div class="max-w-6xl mx-auto">
+
+        <div class="text-center mb-14">
+
+            <p class="text-[#2D6A4F] font-semibold tracking-widest uppercase text-sm">
+                Get to Know Us
+            </p>
+
+            <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-[#1B4332] mt-3">
+                About GALLANT HERITAGE
+            </h2>
+
+            <p class="max-w-3xl mx-auto mt-6 text-gray-600 leading-relaxed">
+                GALLANT HERITAGE hadir sebagai toko perlengkapan outdoor
+                yang menyediakan berbagai kebutuhan untuk para pecinta alam.
+                Kami percaya bahwa setiap perjalanan membutuhkan perlengkapan
+                yang tepat agar petualangan menjadi lebih nyaman dan berkesan.
+            </p>
+
+        </div>
+
+
+        <!-- WHY CHOOSE US -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- CARD 1 -->
+            <div class="bg-white p-8 rounded-2xl shadow-md text-center hover:-translate-y-2 transition duration-300">
+
+                <div class="text-5xl mb-5">
+                    🏕️
+                </div>
+
+                <h3 class="text-xl font-semibold text-[#1B4332] mb-3">
+                    Quality Products
+                </h3>
+
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Menyediakan perlengkapan outdoor dengan kualitas
+                    yang dirancang untuk mendukung berbagai aktivitas.
+                </p>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+            <div class="bg-white p-8 rounded-2xl shadow-md text-center hover:-translate-y-2 transition duration-300">
+
+                <div class="text-5xl mb-5">
+                    🎒
+                </div>
+
+                <h3 class="text-xl font-semibold text-[#1B4332] mb-3">
+                    Comfort & Function
+                </h3>
+
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Mengutamakan kenyamanan dan fungsi produk untuk
+                    membantu perjalanan outdoor menjadi lebih praktis.
+                </p>
+
+            </div>
+
+
+            <!-- CARD 3 -->
+            <div class="bg-white p-8 rounded-2xl shadow-md text-center hover:-translate-y-2 transition duration-300">
+
+                <div class="text-5xl mb-5">
+                    ⛰️
+                </div>
+
+                <h3 class="text-xl font-semibold text-[#1B4332] mb-3">
+                    Adventure Ready
+                </h3>
+
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Menyediakan berbagai pilihan perlengkapan untuk
+                    menemani kegiatan hiking, camping, dan trekking.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- PRODUCTS -->
+<section id="products" class="px-6 md:px-20 py-16">
+
+    <div class="text-center mb-10">
+
+        <h2 class="font-['Playfair_Display'] text-4xl font-bold text-[#1B4332]">
+            Our Products
+        </h2>
+
+        <p class="mt-3 text-[#26352B]">
+            Discover your outdoor essentials
+        </p>
+
+    </div>
+
+
+    <!-- CATEGORY FILTER -->
+    <div class="flex justify-center flex-wrap gap-3 mb-10">
+
+        <button onclick="filterGallery('all')" class="filter-btn bg-[#1B4332] text-white px-5 py-2 rounded-full">
+            All Categories
+        </button>
+
+        <button onclick="filterGallery('shoes')" class="filter-btn bg-[#F1F0E6] text-[#1B4332] px-5 py-2 rounded-full">
+            Shoes
+        </button>
+
+        <button onclick="filterGallery('bags')" class="filter-btn bg-[#F1F0E6] text-[#1B4332] px-5 py-2 rounded-full">
+            Bags
+        </button>
+
+        <button onclick="filterGallery('jacket')" class="filter-btn bg-[#F1F0E6] text-[#1B4332] px-5 py-2 rounded-full">
+            Jacket
+        </button>
+
+        <button onclick="filterGallery('tent')" class="filter-btn bg-[#F1F0E6] text-[#1B4332] px-5 py-2 rounded-full">
+            Tent
+        </button>
+
+    </div>
+
+
+    <!-- PRODUCT GALLERY -->
+    <div id="gallery" class="grid grid-cols-2 md:grid-cols-3 gap-6">
+
+        <!-- SHOES 1 -->
+        <div class="gallery-item" data-category="shoes">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkIFQ2IKx1quFL26M59oWu0DbYPnQ_-zeCsWsf2CjTg2ZmUHzryesorg4&s=10"
+                class="product-image" alt="Trail Running Shoes">
+
+            <div class="product-info">
+                <h3>Trail Running Shoes</h3>
+                <p>Sepatu untuk aktivitas outdoor.</p>
+                <span>Rp450.000</span>
+                <button onclick="addToCart(1)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+
+        <!-- SHOES 2 -->
+        <div class="gallery-item" data-category="shoes">
+
+            <img src="https://down-id.img.susercontent.com/file/id-11134207-7qul5-ljko3lraoduj07"
+                class="product-image" alt="Trekking Shoes">
+
+            <div class="product-info">
+                <h3>Trekking Shoes</h3>
+                <p>Sepatu trekking nyaman dan kuat.</p>
+                <span>Rp550.000</span>
+                <button onclick="addToCart(2)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+
+        <!-- SHOES 3 -->
+        <div class="gallery-item" data-category="shoes">
+
+            <img src="https://s.alicdn.com/@sc04/kf/H5d32a542d4a44d6997fe3c0f28826789i.jpg"
+                class="product-image" alt="Crampon Shoes">
+
+            <div class="product-info">
+                <h3>Crampon Shoes</h3>
+                <p>Sepatu untuk medan ekstrem.</p>
+                <span>Rp650.000</span>
+                <button onclick="addToCart(3)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+
+        <!-- BAGS 1 -->
+        <div class="gallery-item" data-category="bags">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1rSq-d-yGOffIjoPQ4wKcFOa6CxpZ5BkmSHWK32fJ4B3O8JTQapfZMn8&s=10"
+                class="product-image" alt="Hydropack">
+
+            <div class="product-info">
+                <h3>Hydropack</h3>
+                <p>Tas air untuk aktivitas outdoor.</p>
+                <span>Rp180.000</span>
+                <button onclick="addToCart(4)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+
+        <!-- BAGS 2 -->
+        <div class="gallery-item" data-category="bags">
+
+            <img src="https://contents.mediadecathlon.com/p2951811/k$6aed8cdacc35504d0232494cb40b3044/tas-carrier-pria-mt100-50l-simond-8735043.jpg?f=1920x0&format=auto"
+                class="product-image" alt="Carrier">
+
+            <div class="product-info">
+                <h3>Carrier Outdoor</h3>
+                <p>Tas carrier kapasitas besar.</p>
+                <span>Rp350.000</span>
+                <button onclick="addToCart(5)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+
+        <!-- BAGS 3 -->
+        <div class="gallery-item" data-category="bags">
+
+            <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/111/MTA-99783902/brd-44261_tas-daypack-sekolah-tas-gunung-consina-type-andalucia_full04.jpg"
+                class="product-image" alt="Daypack">
+
+            <div class="product-info">
+                <h3>Daypack</h3>
+                <p>Tas praktis untuk perjalanan singkat.</p>
+                <span>Rp220.000</span>
+                <button onclick="addToCart(6)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+
+        <!-- JACKET 1 -->
+        <div class="gallery-item" data-category="jacket">
+
+            <img src="https://www.techwearnow.com/cdn/shop/products/gorpcorejacket-6_1445x.png?v=1678764437"
+                class="product-image" alt="Gorpcore Jacket">
+
+            <div class="product-info">
+                <h3>Gorpcore Jacket</h3>
+                <p>Jaket outdoor bergaya modern.</p>
+                <span>Rp400.000</span>
+                <button onclick="addToCart(7)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+
+        <!-- JACKET 2 -->
+        <div class="gallery-item" data-category="jacket">
+
+            <img src="https://www.everestoutdoor.com/cdn/shop/files/405219_101_m5.png?v=1760109011&width=600"
+                class="product-image" alt="Puffer Jacket">
+
+            <div class="product-info">
+                <h3>Puffer Jacket</h3>
+                <p>Jaket hangat untuk cuaca dingin.</p>
+                <span>Rp500.000</span>
+                <button onclick="addToCart(8)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+
+        <!-- JACKET 3 -->
+        <div class="gallery-item" data-category="jacket">
+
+            <img src="https://www.diadora.com/dw/image/v2/BBPK_PRD/on/demandware.static/-/Sites-diadora-master/default/dw05818682/images/hi-res/102.183196_80013_30_HR.jpg?sw=1920"
+                class="product-image" alt="Windbreaker Jacket">
+
+            <div class="product-info">
+                <h3>Windbreaker Jacket</h3>
+                <p>Jaket ringan untuk aktivitas outdoor.</p>
+                <span>Rp380.000</span>
+                <button onclick="addToCart(9)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+
+        <!-- TENT 1 -->
+        <div class="gallery-item" data-category="tent">
+
+            <img src="https://contents.mediadecathlon.com/p2425700/k$bd8d38a8b9d2502c20c3a5d6b99f2178/tenda-camping-mh100-xxl-4-orang-quechua-8755590.jpg?f=1920x0&format=auto"
+                class="product-image" alt="Dome Tent">
+
+            <div class="product-info">
+                <h3>Dome Camping</h3>
+                <p>Tenda camping untuk keluarga.</p>
+                <span>Rp850.000</span>
+                <button onclick="addToCart(10)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+
+        <!-- TENT 2 -->
+        <div class="gallery-item" data-category="tent">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw74ODtM1aOp3_uFBsa_iw--OAkYeSd-2TJjypUByEDA&s=10"
+                class="product-image" alt="Tunnel Tent">
+
+            <div class="product-info">
+                <h3>Tunnel Tent</h3>
+                <p>Tenda camping model tunnel.</p>
+                <span>Rp1.200.000</span>
+                <button onclick="addToCart(11)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+
+        <!-- TENT 3 -->
+        <div class="gallery-item" data-category="tent">
+
+            <img src="https://i5.walmartimages.com/seo/Ozark-Trail-7-x-7-3-Person-A-Frame-Tent-13-44-lbs_f8add473-a320-405c-84b4-e5032cd1d52c.3bc58506d8055dc9d245b5adda40c43d.jpeg"
+                class="product-image" alt="A Frame Tent">
+
+            <div class="product-info">
+                <h3>A-Frame Tent</h3>
+                <p>Tenda praktis untuk camping.</p>
+                <span>Rp750.000</span>
+                <button onclick="addToCart(12)">+ Keranjang</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SHOPPING CART -->
+<section id="cart" class="px-6 md:px-20 py-16">
+
+    <div class="max-w-5xl mx-auto bg-[#F1F0E6] rounded-2xl shadow-lg p-6">
+
+        <h2 class="text-3xl font-bold text-[#1B4332] mb-6">
+            Shopping Cart
+        </h2>
+
+        <div id="cart-items" class="space-y-4">
+
+            <p class="text-gray-500">
+                Keranjang masih kosong.
+            </p>
+
+        </div>
+
+        <div class="border-t border-gray-300 mt-6 pt-5">
+
+            <div class="flex justify-between text-xl font-bold text-[#1B4332]">
+
+                <span>Total:</span>
+
+                <span id="cart-total">Rp0</span>
+
+            </div>
+
+            <button onclick="checkout()"
+                class="w-full mt-5 bg-[#1B4332] text-white py-3 rounded-lg hover:bg-[#2D6A4F] transition">
+                Checkout
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="contact" class="px-6 md:px-20 py-16">
+<footer class="bg-white lg:grid lg:grid-cols-5">
+  <div class="relative block h-32 lg:col-span-2 lg:h-[350px]">
+    <img
+      src="Pendaki Menatap Pegunungan di Atas Awan.png"
+      alt=""
+      class="absolute inset-0 h-full w-full object-cover"
+    />
+  </div>
+
+  <div class="px-4 py-16 sm:px-6 lg:col-span-3 lg:px-8">
+    <div class="grid grid-cols-1 gap-8 sm:grid-cols-2">
+      <div>
+        <p>
+          <span class="text-xs tracking-wide text-gray-500 uppercase"> Hubungi Kami </span>
+
+          <a
+            href="#"
+            class="block text-2xl font-medium text-gray-900 hover:opacity-75 sm:text-3xl"
+          >
+            +6285726362281
+          </a>
+        </p>
+
+        <ul class="mt-8 space-y-1 text-sm text-gray-700">
+          <li>Senin - Kamis: 10.00 - 17.00</li>
+          <li>Weekend: 9.00 - 15.00</li>
+        </ul>
+
+        <ul class="mt-8 flex gap-6">
+          <li>
+            <a
+              href="#"
+              rel="noreferrer"
+              target="_blank"
+              class="text-gray-700 transition hover:opacity-75"
+            >
+              <span class="sr-only">Facebook</span>
+
+              <svg class="size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              rel="noreferrer"
+              target="_blank"
+              class="text-gray-700 transition hover:opacity-75"
+            >
+              <span class="sr-only">Instagram</span>
+
+              <svg class="size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              rel="noreferrer"
+              target="_blank"
+              class="text-gray-700 transition hover:opacity-75"
+            >
+              <span class="sr-only">Twitter</span>
+
+              <svg class="size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              rel="noreferrer"
+              target="_blank"
+              class="text-gray-700 transition hover:opacity-75"
+            >
+              <span class="sr-only">GitHub</span>
+
+              <svg class="size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              rel="noreferrer"
+              target="_blank"
+              class="text-gray-700 transition hover:opacity-75"
+            >
+              <span class="sr-only">Dribbble</span>
+
+              <svg class="size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c5.51 0 10-4.48 10-10S17.51 2 12 2zm6.605 4.61a8.502 8.502 0 011.93 5.314c-.281-.054-3.101-.629-5.943-.271-.065-.141-.12-.293-.184-.445a25.416 25.416 0 00-.564-1.236c3.145-1.28 4.577-3.124 4.761-3.362zM12 3.475c2.17 0 4.154.813 5.662 2.148-.152.216-1.443 1.941-4.48 3.08-1.399-2.57-2.95-4.675-3.189-5A8.687 8.687 0 0112 3.475zm-3.633.803a53.896 53.896 0 013.167 4.935c-3.992 1.063-7.517 1.04-7.896 1.04a8.581 8.581 0 014.729-5.975zM3.453 12.01v-.26c.37.01 4.512.065 8.775-1.215.25.477.477.965.694 1.453-.109.033-.228.065-.336.098-4.404 1.42-6.747 5.303-6.942 5.629a8.522 8.522 0 01-2.19-5.705zM12 20.547a8.482 8.482 0 01-5.239-1.8c.152-.315 1.888-3.656 6.703-5.337.022-.01.033-.01.054-.022a35.318 35.318 0 011.823 6.475 8.4 8.4 0 01-3.341.684zm4.761-1.465c-.086-.52-.542-3.015-1.659-6.084 2.679-.423 5.022.271 5.314.369a8.468 8.468 0 01-3.655 5.715z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <div>
+          <p class="font-medium text-gray-900">Layanan</p>
+
+          <ul class="mt-6 space-y-4 text-sm">
+            <li>
+              <a href="#" class="text-gray-700 transition hover:opacity-75"> 1on1 Coaching </a>
+            </li>
+
+            <li>
+              <a href="#" class="text-gray-700 transition hover:opacity-75"> Company Review </a>
+            </li>
+
+            <li>
+              <a href="#" class="text-gray-700 transition hover:opacity-75">
+                Accounts Review
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="text-gray-700 transition hover:opacity-75"> HR Consulting </a>
+            </li>
+
+            <li>
+              <a href="#" class="text-gray-700 transition hover:opacity-75">
+                SEO Optimisation
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="font-medium text-gray-900">Tentang Kami</p>
+
+          <ul class="mt-6 space-y-4 text-sm">
+            <li>
+              <a href="#" class="text-gray-700 transition hover:opacity-75"> About </a>
+            </li>
+
+            <li>
+              <a href="#" class="text-gray-700 transition hover:opacity-75"> Meet the Team </a>
+            </li>
+
+            <li>
+              <a href="#" class="text-gray-700 transition hover:opacity-75">
+                Accounts Review
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-12 border-t border-gray-100 pt-12">
+      <div class="sm:flex sm:items-center sm:justify-between">
+        <ul class="flex flex-wrap gap-4 text-xs">
+          <li>
+            <a href="#" class="text-gray-500 transition hover:opacity-75">
+              Syarat & Ketentuan
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="text-gray-500 transition hover:opacity-75"> Kebijakan Privasi </a>
+          </li>
+
+          <li>
+            <a href="#" class="text-gray-500 transition hover:opacity-75"> Bantuan </a>
+          </li>
+        </ul>
+
+        <p class="mt-8 text-xs text-gray-500 sm:mt-0">
+          &copy; 2026 GALLANT HERITAGE. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+</section>
+
+<!-- JAVASCRIPT -->
+<script src="lutpi.js"></script>
+
+</body>
+</html>

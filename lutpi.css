@@ -1,0 +1,93 @@
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+/* ======================================
+   KARTU PRODUK
+====================================== */
+
+.gallery-item {
+    background: #F1F0E6;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    /* ANIMASI PRODUK */
+    opacity: 1;
+    transform: translateY(0);
+    transition:
+        opacity 0.5s ease,
+        transform 0.5s ease,
+        box-shadow 0.3s ease;
+}
+
+/* EFEK HOVER PRODUK */
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+}
+
+/* ANIMASI SAAT FILTER */
+
+.gallery-item.hide {
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+}
+
+/* ======================================
+   GAMBAR PRODUK
+====================================== */
+
+.product-image {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+/* ======================================
+   INFORMASI PRODUK
+====================================== */
+
+.product-info {
+    padding: 16px;
+}
+
+.product-info h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1B4332;
+}
+
+.product-info p {
+    font-size: 13px;
+    color: #666;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.product-info span {
+    display: block;
+    font-weight: 700;
+    color: #1B4332;
+    margin-bottom: 12px;
+}
+
+/* ======================================
+   TOMBOL PRODUK
+====================================== */
+
+.product-info button {
+    width: 100%;
+    background: #1B4332;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.product-info button:hover {
+    background: #2D6A4F;
+}
